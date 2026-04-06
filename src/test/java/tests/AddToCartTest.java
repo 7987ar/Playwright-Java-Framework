@@ -33,7 +33,9 @@ public class AddToCartTest extends BaseTest {
         homePage.addProductToCart();
         homePage.goToCart();
 
-        System.out.println("Product added to cart successfully");
+        System.out.println("Product added to cart successfully - updated by branch");
+        System.out.println("Branch testing in progress");
+        System.out.println("Practicing Git branch changes");
       //  public static String takeScreenshot(Page page)
         
    
